@@ -42,7 +42,7 @@
 
 ## 導入は3ステップ
 
-1. [最新Release](https://github.com/youtotto/appinsight-lite/releases/latest)から **`appinsight-lite-1.3.2-free-bundle.zip`** をダウンロードし、展開します。
+1. [最新Release](https://github.com/youtotto/appinsight-lite/releases/latest)の「Assets」から **`appinsight-lite-1.3.2-free-bundle.zip`** をダウンロードし、展開します。
 2. kintoneシステム管理 →「プラグイン」→「読み込む」で、中の **`appinsight-lite-1.3.2-free-plugin.zip`** をZIPのまま読み込み、対象アプリに追加します。**bundleを直接読み込まないでください。**
 3. アプリの設定 →「プラグイン」→「AppInsight Lite」の設定を開くと、フィールド一覧と使用箇所が表示されます。
 
@@ -50,9 +50,9 @@
 
 | 配布ファイル | 用途 |
 |---|---|
-| `appinsight-lite-1.3.2-free-bundle.zip` | プラグインと説明書をまとめたZIP。初めての方におすすめ |
-| `appinsight-lite-1.3.2-free-plugin.zip` | kintoneへ直接読み込むプラグイン。bundle内と同じファイル |
-| `SHA256SUMS-links-20261016.txt` | 上記ZIPのSHA-256一覧 |
+| [appinsight-lite-1.3.2-free-bundle.zip](https://github.com/youtotto/appinsight-lite/releases/download/v1.3.2/appinsight-lite-1.3.2-free-bundle.zip) | プラグインと説明書をまとめたZIP。初めての方におすすめ |
+| [appinsight-lite-1.3.2-free-plugin.zip](https://github.com/youtotto/appinsight-lite/releases/download/v1.3.2/appinsight-lite-1.3.2-free-plugin.zip) | kintoneへ直接読み込むプラグイン。bundle内と同じファイル |
+| [SHA256SUMS-links-20261016.txt](https://github.com/youtotto/appinsight-lite/releases/download/v1.3.2/SHA256SUMS-links-20261016.txt) | 上記ZIPのSHA-256一覧 |
 
 ## 使う前に知っておきたいこと
 
