@@ -1,12 +1,16 @@
 # AppInsight Lite
 
+## [v1.3.4 のダウンロード](https://github.com/youtotto/appinsight-lite/releases/tag/v1.3.4)
+
+初回設定ガイドを追加しました。フィールドの検索や絞り込み、メモの設定を案内します。周りの設定を見ながら、枠で示された項目を操作できます。途中で閉じた場合も、設定画面の「設定ガイドを表示」から手順1に戻れます。
+
 **このフィールド、どこで使っている？ アプリの設定とJavaScriptから確認できます。**
 
 1つのkintoneアプリのフィールドを、プラグイン設定画面で点検する無料ツールです。項目を探し、使用箇所や参照候補を確認して、メモやCSVで残せます。レコードの値は変更しません。
 
 [無料で入手する](https://github.com/youtotto/appinsight-lite/releases/latest) · [機能の早見表](#features) · [実機で見る使い方](#example) · [導入する](#install)
 
-公開版：**1.3.2** ／ 無料・MIT License ／ PC版kintone向け
+公開版：**1.3.4** ／ 無料・MIT License ／ PC版kintone向け
 
 ## 実機で見る使い方
 
@@ -42,17 +46,17 @@
 
 ## 導入は3ステップ
 
-1. [最新Release](https://github.com/youtotto/appinsight-lite/releases/latest)の「Assets」から **`appinsight-lite-1.3.2-free-bundle.zip`** をダウンロードし、展開します。
-2. kintoneシステム管理 →「プラグイン」→「読み込む」で、中の **`appinsight-lite-1.3.2-free-plugin.zip`** をZIPのまま読み込み、対象アプリに追加します。**bundleを直接読み込まないでください。**
+1. [最新Release](https://github.com/youtotto/appinsight-lite/releases/latest)の「Assets」から **`appinsight-lite-1.3.4-free-bundle.zip`** をダウンロードし、展開します。
+2. kintoneシステム管理 →「プラグイン」→「読み込む」で、中の **`appinsight-lite-1.3.4-free-plugin.zip`** をZIPのまま読み込み、対象アプリに追加します。**bundleを直接読み込まないでください。**
 3. アプリの設定 →「プラグイン」→「AppInsight Lite」の設定を開くと、フィールド一覧と使用箇所が表示されます。
 
 メモを残す場合は設定を保存します。詳細画面のコード表示を使う場合はオプションをオンにして保存し、アプリを更新します。アプリ更新前に、他の未反映変更も確認してください。
 
 | 配布ファイル | 用途 |
 |---|---|
-| [appinsight-lite-1.3.2-free-bundle.zip](https://github.com/youtotto/appinsight-lite/releases/download/v1.3.2/appinsight-lite-1.3.2-free-bundle.zip) | プラグインと説明書をまとめたZIP。初めての方におすすめ |
-| [appinsight-lite-1.3.2-free-plugin.zip](https://github.com/youtotto/appinsight-lite/releases/download/v1.3.2/appinsight-lite-1.3.2-free-plugin.zip) | kintoneへ直接読み込むプラグイン。bundle内と同じファイル |
-| [SHA256SUMS-links-20261016.txt](https://github.com/youtotto/appinsight-lite/releases/download/v1.3.2/SHA256SUMS-links-20261016.txt) | 上記ZIPのSHA-256一覧 |
+| [appinsight-lite-1.3.4-free-bundle.zip](https://github.com/youtotto/appinsight-lite/releases/download/v1.3.4/appinsight-lite-1.3.4-free-bundle.zip) | プラグインと説明書をまとめたZIP。初めての方におすすめ |
+| [appinsight-lite-1.3.4-free-plugin.zip](https://github.com/youtotto/appinsight-lite/releases/download/v1.3.4/appinsight-lite-1.3.4-free-plugin.zip) | kintoneへ直接読み込むプラグイン。bundle内と同じファイル |
+| [SHA256SUMS.txt](https://github.com/youtotto/appinsight-lite/releases/download/v1.3.4/SHA256SUMS.txt) | 上記ZIPのSHA-256一覧 |
 
 ## 使う前に知っておきたいこと
 
@@ -67,7 +71,6 @@
 |---|---|
 | **AppInsight Lite（このツール）** | 1アプリ内の設定・アップロードJSを手早く点検 |
 | [AppInsight for kintone](https://www.nestrec.com/appinsight) | 他アプリとのつながりも含めて調べ、必要な情報をパーツで配置 |
-| [AppInsight AI Review](https://www.nestrec.com/appinsight-ai) | 解析結果の読み解き、確認事項・改善案の整理を支援 |
 
 ## 詳しく調べる
 
